@@ -1,8 +1,13 @@
 [
   {
     "filename": "latest.csv",
-    "date": "04/12/2026",
-    "display": "4 Δεκέμβρη 2026"
+    "date": "07/12/2026",
+    "display": "7 Δεκέμβρη 2026"
+  },
+  {
+    "filename": "20261207_sep_data.csv",
+    "date": "07/12/2026",
+    "display": "7 Δεκέμβρη 2026"
   },
   {
     "filename": "20261204_sep_data.csv",
